@@ -120,7 +120,7 @@ body {
 
 textarea {
     width: 100%;
-    min-height: 136px;
+    min-height: 46px;
     padding: 14px 16px;
     resize: vertical;
     border: 1px solid #d4d4d8;
