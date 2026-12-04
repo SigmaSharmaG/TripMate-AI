@@ -77,7 +77,7 @@ def flight_agent(state: TravelState):
 
 # Hotel agent
 def hotel_agent(state: TravelState):
-    query = f"Best hotel for {state["user_query"]}"
+    query = f"Best hotel for {state.get('user_query', '')}"
     hotel_result = tavily_search(query)
 
     return {
