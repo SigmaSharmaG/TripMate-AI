@@ -20,13 +20,17 @@
 
     <main class="app-container">
 
-        <section class="hero-section">
-            <div class="badge">
-                TripMate AI — A Multi-Agent Travel Planner with LangGraph
+        <header class="app-header">
+            <div class="badge">TripMate AI</div>
+            <div class="status-pill">
+                <span class="status-dot"></span>
+                Online
             </div>
+        </header>
 
+        <section class="hero-section">
             <h1>
-                Plan Your Perfect Trip with AI
+                Plan your next trip
             </h1>
 
             <p>
@@ -42,11 +46,6 @@
                     <p>
                         Example: Plan a complete 7 days Japan trip from Bangladesh under 2 lakhs.
                     </p>
-                </div>
-
-                <div class="status-pill">
-                    <span class="status-dot"></span>
-                    Online
                 </div>
             </div>
 
@@ -113,7 +112,51 @@
     </main>
 
     <footer>
-        Built with FastAPI, LangGraph, Groq, PostgreSQL, Tavily and AviationStack
+        <ul class="tech-stack" aria-label="Technology stack">
+            <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M13.5 2 4.8 13h5.8l-.9 9L19.2 11h-6.1z" fill="currentColor"/>
+                </svg>
+                <span>FastAPI</span>
+            </li>
+            <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 6.5 17 12 7 17.5M7 6.5v11" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+                    <circle cx="7" cy="6.5" r="2" fill="currentColor"/>
+                    <circle cx="7" cy="17.5" r="2" fill="currentColor"/>
+                    <circle cx="17" cy="12" r="2" fill="currentColor"/>
+                </svg>
+                <span>LangGraph</span>
+            </li>
+            <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="7" y="7" width="10" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/>
+                    <path d="m10 14 2-4 2 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+                </svg>
+                <span>Groq</span>
+            </li>
+            <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <ellipse cx="12" cy="5.5" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+                <span>PostgreSQL</span>
+            </li>
+            <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="m15.5 15.5 5 5M10.5 6v9m-4.5-4.5h9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/>
+                </svg>
+                <span>Tavily</span>
+            </li>
+            <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="currentColor"/>
+                </svg>
+                <span>AviationStack</span>
+            </li>
+        </ul>
     </footer>
 
     <!-- Markdown Renderer -->
