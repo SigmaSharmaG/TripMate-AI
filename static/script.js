@@ -138,6 +138,7 @@ function downloadPDF() {
 
     downloadBtn.textContent = "Preparing PDF...";
     downloadBtn.disabled = true;
+    pdfContent.classList.add("pdf-export");
 
     const options = {
         margin: 0.5,
@@ -166,10 +167,12 @@ function downloadPDF() {
         .from(pdfContent)
         .save()
         .then(() => {
+            pdfContent.classList.remove("pdf-export");
             downloadBtn.textContent = oldText;
             downloadBtn.disabled = false;
         })
         .catch(() => {
+            pdfContent.classList.remove("pdf-export");
             downloadBtn.textContent = oldText;
             downloadBtn.disabled = false;
             showError("Could not download PDF.");
@@ -181,3 +184,24 @@ document.addEventListener("keydown", function(event) {
         sendMessage();
     }
 });
+
+function applyTheme(theme) {
+    const themeToggle = document.getElementById("themeToggle");
+    const isDark = theme === "dark";
+
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    themeToggle.textContent = isDark ? "Light mode" : "Dark mode";
+    themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+}
+
+function toggleTheme() {
+    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+
+    localStorage.setItem("tripmate_theme", nextTheme);
+    applyTheme(nextTheme);
+}
+
+const savedTheme = localStorage.getItem("tripmate_theme");
+applyTheme(savedTheme === "dark" ? "dark" : "light");
+document.getElementById("themeToggle").addEventListener("click", toggleTheme);
